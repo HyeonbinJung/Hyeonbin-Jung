@@ -107,41 +107,52 @@
 <details>
 <summary><b>🔬 Research Experience</b></summary>
 
-<table><tr>
-<td width="132" align="center" valign="top"><img src="assets/co-fen.png" width="120" alt="Fact-based Economic Network"></td>
-<td valign="top">
+<table><tr><td>
 
-**Researcher** — [Fact-based Economic Network (경제지식네트워크)](https://fenkorea.kr/bbs/bbsDetail.php?cid=events&idx=8933&up=2&ckattempt=2) · Seoul · *2022*  
-<sub>With Y. Min &amp; K. Ireh · presented at the Fact-based Economic Network</sub>  
+**Undergraduate Research Assistant** — [MIT Schwarzman College of Computing](https://computing.mit.edu/) · Cambridge, MA  
+<sub>Professor David Rand &nbsp;·&nbsp; collaborating with Dr. Ziv Epstein</sub>  
 <img src="assets/rule.svg" width="100%" height="1">
-- Researched the practical effectiveness of proprietary-trading quant strategies in the Korean market
-- Analyzed why market-making strategies struggle to work in Korea, looking at the market structure and regulatory constraints they face
-- Studied the problems of Korea's inheritance-tax system and presented *Korea Inheritance Tax Story*
+- Labeling AI-generated content and studying the effects of AI disclosure
+- Measuring AI-assisted creativity
 
-</td>
-</tr></table>
+</td></tr></table>
 
-<table><tr>
-<td width="132" align="center" valign="top"><img src="assets/co-waterloo.png" width="120" alt="University of Waterloo"></td>
-<td valign="top">
+<table><tr><td>
 
-**Undergraduate Researcher** — [University of Waterloo](https://uwaterloo.ca/) · Waterloo, ON  
+**Undergraduate Research Assistant** — [University of Cambridge, Judge Business School](https://www.jbs.cam.ac.uk/) · Cambridge, UK  
+<sub>Professor Sarah Kroechert</sub>  
 <img src="assets/rule.svg" width="100%" height="1">
-- Researched how machine-learning models are evaluated — validation design, out-of-sample testing and the metrics used to compare models
+- Collecting and validating historical CEO Wikipedia edit data
+- Matching executives to firms for executive-protection research
 
-</td>
-</tr></table>
+</td></tr></table>
 
-<table><tr>
-<td width="132" align="center" valign="top"><img src="assets/co-facademy.png" width="120" alt="Financial Academy"></td>
-<td valign="top">
+<table><tr><td>
 
-**Invited Guest Researcher** — [Financial Academy](https://www.facademy.co.kr/notice/118?sst=wr_hit&sod=desc&sop=and&page=2) · Seoul · *2022*  
+**Undergraduate Research Assistant** — [Yonsei University, School of Business](https://ysb.yonsei.ac.kr/) · Seoul  
+<sub>Professor Jeonghye Choi</sub>  
 <img src="assets/rule.svg" width="100%" height="1">
-- Invited as a guest to research financial-crisis regimes through past financial crises, and how AI can recognize and respond to crisis regimes in markets
+- Research focus: social media and marketing
 
-</td>
-</tr></table>
+</td></tr></table>
+
+<table><tr><td>
+
+**Undergraduate Research Assistant** — [Seoul National University, Business School](https://cba.snu.ac.kr/) · Seoul  
+<sub>Professor Jungju Yu</sub>  
+<img src="assets/rule.svg" width="100%" height="1">
+- Researching online advertising, consumer data and AI in marketing
+
+</td></tr></table>
+
+<table><tr><td>
+
+**Undergraduate Research Assistant** — [University of Waterloo, School of Public Health Sciences](https://uwaterloo.ca/public-health-sciences/) · Waterloo, ON  
+<sub>Professor Ashley Amson</sub>  
+<img src="assets/rule.svg" width="100%" height="1">
+- Developing a project on digital media, social media marketing and health communication (ideation stage)
+
+</td></tr></table>
 
 </details>
 
