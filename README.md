@@ -107,7 +107,7 @@
 <details>
 <summary><b>🔬 Research Experience</b></summary>
 
-<table><tr><td>
+<table><tr><td width="100%">
 
 **Undergraduate Research Assistant** — [MIT Schwarzman College of Computing](https://computing.mit.edu/) · Cambridge, MA  
 <sub>Professor David Rand &nbsp;·&nbsp; collaborating with Dr. Ziv Epstein</sub>  
@@ -117,7 +117,7 @@
 
 </td></tr></table>
 
-<table><tr><td>
+<table><tr><td width="100%">
 
 **Undergraduate Research Assistant** — [University of Cambridge, Judge Business School](https://www.jbs.cam.ac.uk/) · Cambridge, UK  
 <sub>Professor Sarah Kroechert</sub>  
@@ -127,7 +127,7 @@
 
 </td></tr></table>
 
-<table><tr><td>
+<table><tr><td width="100%">
 
 **Undergraduate Research Assistant** — [Yonsei University, School of Business](https://ysb.yonsei.ac.kr/) · Seoul  
 <sub>Professor Jeonghye Choi</sub>  
@@ -136,7 +136,7 @@
 
 </td></tr></table>
 
-<table><tr><td>
+<table><tr><td width="100%">
 
 **Undergraduate Research Assistant** — [Seoul National University, Business School](https://cba.snu.ac.kr/) · Seoul  
 <sub>Professor Jungju Yu</sub>  
@@ -145,7 +145,7 @@
 
 </td></tr></table>
 
-<table><tr><td>
+<table><tr><td width="100%">
 
 **Undergraduate Research Assistant** — [University of Waterloo, School of Public Health Sciences](https://uwaterloo.ca/public-health-sciences/) · Waterloo, ON  
 <sub>Professor Ashley Amson</sub>  
